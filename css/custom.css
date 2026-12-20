@@ -1,0 +1,39 @@
+/*
+
+Custom style
+
+You can override the default class or style here
+
+This file will not be overwritten by the updater
+
+*/
+
+/* Site-wide typography; preserve icon font families. */
+body, button, input, select, textarea { font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+h1, h2, h3, h4, h5, h6, .site-title { font-family: 'DM Sans', system-ui, sans-serif; font-weight: 700; }
+
+/* Original winter-themed identity; keeps the existing game-directory layout. */
+.winter-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  font-size: 32px;
+  line-height: 1;
+  color: #e8fbff;
+  background: #175a85;
+  border: 1px solid #9ae6ff;
+  border-radius: 50%;
+}
+.navbar-brand { white-space: normal; max-width: 82%; }
+.intro-content { padding: 18px; }
+.intro-content h2 { margin-top: 24px; }
+.intro-content h3 { margin-top: 16px; }
+.intro-content a { color: #a5dfff; }
+.intro-content a:hover { color: #fff; }
+@media (max-width: 767px) {
+  .game-iframe-container { min-height: 420px; }
+  .navbar-brand .site-title { font-size: 1rem; }
+}

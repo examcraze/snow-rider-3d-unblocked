@@ -1,0 +1,1 @@
+# Add only publisher records authorized for this website.
